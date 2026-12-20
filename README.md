@@ -1,4 +1,4 @@
-```markdown
+
 # 🛡️ Árvore de Decisão ID3 – Classificação de Tráfego e Cibersegurança
 
 ![Python](https://img.shields.io/badge/Python-3.8+-blue.svg?style=for-the-badge&logo=python&logoColor=white)
@@ -61,5 +61,3 @@ A árvore gerada possui profundidade máxima de 4 níveis para manter a explicab
    pip install pandas numpy scikit-learn matplotlib
    ```
 3. Execute o script principal ou abra o notebook no Google Colab.
-```
-```
